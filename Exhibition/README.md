@@ -45,7 +45,7 @@ before and nobody reads instructions.
 | Format | Two-device interactive game (iPhone + Mac) |
 | Tools | SwiftUI · SpriteKit · Vision · Core ML / Create ML · AVFoundation · Network.framework |
 | Input | Breath (microphone strength only, never audio), hand pinches (camera) |
-| Team | 2 people |
+| Team | Day Chae (Lauren) & Luke |
 | Advisor | Jason Lee, Researcher/Technology Mentor, Apple Developer Academy @ POSTECH |
 
 ## Photos
